@@ -1,4 +1,4 @@
-1. O problema ou oportunidade percebida; 
+1. O problema ou oportunidade percebida;
 Pessoas estão pedindo comida por aplicativos de delivery mais do que nunca. 
 
  
