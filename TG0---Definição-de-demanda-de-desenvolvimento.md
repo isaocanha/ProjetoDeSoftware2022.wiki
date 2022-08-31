@@ -29,3 +29,4 @@ Servidor de comunicação entre cliente e restaurante sempre em ordem; Recebimen
 **8. Avalie os riscos.**
 
 Roubo de dados no pagamento; Mínima adesão de restaurantes; Servidor não suportando demanda; Dependência de pessoas para o bom funcionamento. 
+![Justificativas](https://user-images.githubusercontent.com/83376070/187780479-cc957ffc-5512-4b57-83b5-3643778cfd50.png)
